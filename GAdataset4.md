@@ -1,0 +1,2 @@
+The feature columns of this dataset are identical to [GAdataset3](https://github.com/DataAnalyticsinStudentHands/ARM_SyntheticData/wiki/GAdataset3). Two rules are embedded in this dataset: a subject has 40% chances of presenting the health outcome if exposed to V8 and V10 (versus a 10% baseline). The chances are also worsen by V4, which has a linear impact, from 0 to +20%. The resulting dataset includes 333 cases out of 1000.
+
