@@ -15,5 +15,6 @@ The listed features have the following impact on the probability of the subject 
 * Systolic blood pressure **and** diabetes: these two features have no impact unless they happen together (diabetes = TRUE & pressure >= 150). If this condition is verified, the probability of health outcome goes up by 0.2 (+20%). 
 * Exercise reduces the risk of cases by 0.2 if light and 0.4 if intense. However, exercise has **no effect** in case of high blood pressure (>= 150).
 
+The dataset includes 3220 cases and 16780 controls.
 
 
