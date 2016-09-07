@@ -1,0 +1,2 @@
+This dataset includes 5 continuous variables (V1-V5), 2 integer (V6-V7) and 3 logical (V8-V10). The continuous variables have uniform distribution between 0 and 10. The integer variables are uniform between 0 and 20. The logical variables have a Bernoulli distribution with p = 0.4. The baseline chance is 10%. It increases to 50% if a subject is exposed to V1 > 6.0 and V10 = TRUE. 154 out of 1000 subjects are cases.
+
