@@ -4,7 +4,7 @@ Here you will find a detailed description of the Synthetic Datasets used by DASH
 
 Click on a dataset for more information:
 * [GAdataset1](https://github.com/DataAnalyticsinStudentHands/ARM_SyntheticData/wiki/GAdataset1)
-* GAdataset2
+* [GAdataset2](https://github.com/DataAnalyticsinStudentHands/ARM_SyntheticData/wiki/GAdataset2)
 * GAdataset3
 * GAdataset4
 * GAdataset5
