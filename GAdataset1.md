@@ -1,0 +1,1 @@
+This dataset includes 10 continuous variables of uniform distribution between 0 and 10. The only active exposure is V1, which causes a chance of health outcome of 50% if above the threshold of 6.0. The baseline chance is 10%. 259 are cases, the remaining 741 subjects are controls.
